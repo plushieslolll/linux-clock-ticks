@@ -16,6 +16,20 @@ python3 linux-clock-ticks.py 12345 100
 123.450000 CPU seconds
 ```
 
+## JSON Lines
+
+Write CPU time in integer microseconds as newline-delimited JSON for use in scripts. The default text output stays unchanged.
+
+```sh
+python3 linux-clock-ticks.py --jsonl 12345 100
+```
+
+First output record
+
+```json
+{"ticks": 12345, "hz": 100, "cpu_microseconds": 123450000}
+```
+
 ## Test
 
 Run `python3 test_cli.py` to check the command line examples.
